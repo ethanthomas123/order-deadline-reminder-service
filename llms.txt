@@ -1,0 +1,19 @@
+# order-deadline-reminder-service
+
+> Schedule the next unfinished e-commerce deadline and queue its customer order update.
+
+## What this repository proves
+
+User outcome: A typed order-state decision that schedules dispatch and hands the next customer deadline to a queue.
+Use case: order-deadline-reminders
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.cron.create`
+
+Infrai capabilities used: cron.create, queue.publish
+Runnable entry points: see README.md
+Verification sources: `tests/test_order_reminders.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
